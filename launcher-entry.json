@@ -1,0 +1,17 @@
+{
+  "name": "yi-1.5-9b",
+  "backend": "llamacpp",
+  "extra_args": [
+    "-ngl",
+    "99",
+    "-fa",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-mmap",
+    "--jinja"
+  ],
+  "note": "Yi-1.5-9B (01.AI)"
+}
